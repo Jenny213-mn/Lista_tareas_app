@@ -1,0 +1,12 @@
+# Ignorar carpetas de PyInstaller
+build/
+dist/
+*.spec
+
+# Ignorar caché de Python
+__pycache__/
+*.pyc
+
+# Ignorar archivos de IDEs
+.vscode/
+.idea/
